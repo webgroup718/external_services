@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "generated_at": null,
+  "refresh_interval_minutes": 5,
+  "services": [],
+  "summary": {
+    "provider_count": 7,
+    "fetch_failures": 7
+  },
+  "disclaimer": "Public provider status information only. This does not represent Brooklyn College tenant-specific or account-specific service health."
+}
