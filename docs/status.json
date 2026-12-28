@@ -1,11 +1,2468 @@
 {
   "schema_version": 1,
-  "generated_at": null,
+  "generated_at": "2026-12-28T22:11:22+00:00",
   "refresh_interval_minutes": 5,
-  "services": [],
+  "services": [
+    {
+      "id": "microsoft365",
+      "name": "Microsoft 365",
+      "url": "https://status.cloud.microsoft/m365/",
+      "result": {
+        "overall": {
+          "label": "Updates reported — review details",
+          "class": "warn"
+        },
+        "components": [],
+        "incidents": [
+          {
+            "name": "Microsoft Admin Center",
+            "description": "div This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference&nbsp; a target=\"_blank\" href=\"https://www.twitter.com/MSFT365Status\" https://www.twitter.com/MSFT365Status /a &nbsp;for additional insights into widespread, active incidents. /div"
+          }
+        ],
+        "note": "This public feed is not a complete tenant-level Microsoft 365 health dashboard. An empty feed does not confirm that every service is operational.",
+        "error": "",
+        "fetch_state": "fresh",
+        "checked_at": "2026-12-28T22:11:20+00:00",
+        "last_successful_check": "2026-12-28T22:11:20+00:00"
+      }
+    },
+    {
+      "id": "brightspace",
+      "name": "CUNY Brightspace (D2L)",
+      "url": "https://status.d2l.com",
+      "result": {
+        "overall": {
+          "label": "Status unavailable",
+          "class": "unknown"
+        },
+        "components": [],
+        "incidents": [],
+        "note": "",
+        "error": "HTTP Error 404: Not Found",
+        "fetch_state": "unavailable",
+        "checked_at": "2026-12-28T22:11:21+00:00",
+        "last_successful_check": ""
+      }
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "url": "https://status.dropbox.com",
+      "result": {
+        "overall": {
+          "label": "Operational",
+          "class": "good"
+        },
+        "components": [
+          {
+            "name": "Website",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Desktop Application",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Mobile Application",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "API",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Paper",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Dash",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Protect",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Replay",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "DocSend",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "MCP Server",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Support Services",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          }
+        ],
+        "incidents": [],
+        "note": "",
+        "error": "",
+        "fetch_state": "fresh",
+        "checked_at": "2026-12-28T22:11:21+00:00",
+        "last_successful_check": "2026-12-28T22:11:21+00:00"
+      }
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "url": "https://www.zoomstatus.com",
+      "result": {
+        "overall": {
+          "label": "Degraded performance",
+          "class": "warn"
+        },
+        "components": [
+          {
+            "name": "Zoom Meetings",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Chat",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Dashboard & Reporting",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Web SDK",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Rooms",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Contact Center",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Revenue Accelerator",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Whiteboard",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Web Portal (Admin/Users/Provisioning/Dashboard & Reporting)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Virtual Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Contact Center",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Contact Center",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Contact Center",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Contact Center",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Contact Center",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calendar",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Blog",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Contact Center",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Slack",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Video SDK",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AIC",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Download Center & Clients",
+            "status": {
+              "label": "Degraded performance",
+              "class": "warn"
+            }
+          },
+          {
+            "name": "REST API",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calling (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calling (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calling (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calling (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calling (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calling (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calling (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Third Party Contact Center Integration (Five9/Twilio/Talkdesk/inContact/Genesys)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat Messaging: Peer To Peer Messaging, History, Channels, Mobile Push Notifications",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Rooms Digital Signage",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Deals",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Web Portal (Admin/Users/Provisioning)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Knowledge Base",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Mail",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voice Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Microsoft Teams",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "CoBrowse SDK",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AI",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Marketplace",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "SMS/MMS (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Devices (Softphones/Deskphones)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Devices (Softphones/Deskphones)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Devices (Softphones/Deskphones)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Devices (Softphones/Deskphones)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Devices (Softphones/Deskphones)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Devices (Softphones/Deskphones)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Integration (API/Webhook)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "User Profiles and Presence",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Email Notifications",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Video (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chatbot",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Desktop Client (Supervisors/Agents)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Video (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Video (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Video (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Video (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Video (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Scheduler",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Clips",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat Agent",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Google Workspace",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AI Services API",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Web Portal",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Webhooks",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Devices (Softphones/Deskphones)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "File Transfers: File, Video, Pictures, Voice",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Workspace Reservation",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Conversations",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Ticketing",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Cisco Rooms registered to Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Web Client (Supervisors/Agents)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AIC",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Lti Pro",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Admin Portal - Agent Provision",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "In-Meeting Chat/Polling",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Provider Exchange",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Provider Exchange",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Provider Exchange",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Provider Exchange",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Provider Exchange",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Provider Exchange",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Archive Message: Archiving IM message with Third-parties and Email Notifications",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recordings",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "SMS/MMS (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Web Client",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Phone Support",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Polycom Rooms registered to Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Developer Documentation Website",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "3rd Party Messaging/Social (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "3rd Party Messaging/Social (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "3rd Party Messaging/Social (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "3rd Party Messaging/Social (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "3rd Party Messaging/Social (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Visitor Management",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Mobile Client (Agents)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Epic FHIR",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Admin Portal - Knowledge Base",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Provider Exchange",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Emergency Calling",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Emergency Calling",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Emergency Calling",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Emergency Calling",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Emergency Calling",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Emergency Calling",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Search",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Rooms",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Community",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "3rd Party Integration Clients (e.g. Salesforce, ServiceNow, Zendesk, Meta)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calling (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "3rd Party Messaging/Social (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Email (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Email (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Email (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Email (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Email (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Microsoft OneDrive for Organizations",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Admin Portal - Reporting Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Workspace Reservation Dashboard & Reporting",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Emergency Calling",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Cloud Recording",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Integrations/Calendar/Plug-In/Add-In",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Reporting Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Phone Node Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AI",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Email (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Outbound Dialers",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Outbound Dialers",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Outbound Dialers",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Outbound Dialers",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Outbound Dialers",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Admin Portal - Others",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Translation",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Ellkay",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat Support",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Archiving",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Dashboard",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Learning Center",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Developer Platform (APIs/Webhooks)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Outbound Dialers",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Remote Control",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Remote Control",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Remote Control",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Remote Control",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Remote Control",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "SMS",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Profile Card",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "SMS/MMS (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "SMS/MMS (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Hardware Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Support Portal",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Analytics",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Live Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Calling Out",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Developer Platform (SDKs)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Remote Control",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "AI Expert Assist",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "AI Expert Assist",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "AI Expert Assist",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "AI Expert Assist",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "AI Expert Assist",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AIC",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Website",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Hardware Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Live Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Scheduling Displays",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Native PSTN",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Native PSTN",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Learning Center",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Accounts",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Closed Captioning",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "AI Expert Assist",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "PSTN",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Workforce Management",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Carrier Platform",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Carrier Platform",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Homepage",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "People",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "PCI Integration",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Native PSTN",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording Service",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "SMS",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voicemail/Recording/Call Log",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Voicemail",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Products",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Teams",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Live Streaming",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC - Premises",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "PSTN",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Canvas",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Phone",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Cobrowse",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "SMS (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Contact Sales",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Coaching",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Meeting Dial-in/Telephony",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Events",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Provider Exchange (PEX)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Devices (Softphones/Deskphones)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Cobrowse",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Scoring",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AICW",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Conference Room Connector",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "BYOC",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Coaching Activity Tracker",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "PCI Integration",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Recording",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AIC",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "PCI Integration",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "AI Role Play",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Meeting Invite",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "My Notes",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Video Engagement",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Ask ZRA",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "SIP Connected Audio (SCA)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Transcription",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Forecast",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom for Intune",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "PCI Integration",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Engage",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "CX Insight",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Webinars",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Cobrowse",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AI",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "3rd Party Messaging/Social (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "SMS (Send meeting invite via SMS)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Chat (Inbound/Outbound)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "PSTN",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Meeting Dial-out/Telephony",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "AI Image Generation",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Real Time Media Streams (RTMS)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Subscriptions",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Webinars Plus and Events",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Workforce Management",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Survey",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Clinical Notes",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Tasks",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Video Management",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Hub",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Quality Management",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Paper",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Slides",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Sheets",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Gallery",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "ZoomMate",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom Node",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Zoom AI Services (ZAS)",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          }
+        ],
+        "incidents": [
+          {
+            "name": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
+            "description": "identified · Impact: minor"
+          }
+        ],
+        "note": "",
+        "error": "",
+        "fetch_state": "fresh",
+        "checked_at": "2026-12-28T22:11:21+00:00",
+        "last_successful_check": "2026-12-28T22:11:21+00:00"
+      }
+    },
+    {
+      "id": "handshake",
+      "name": "Handshake",
+      "url": "https://status.joinhandshake.com",
+      "result": {
+        "overall": {
+          "label": "Operational",
+          "class": "good"
+        },
+        "components": [
+          {
+            "name": "Handshake for Students - US",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Handshake for Students - EU",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Handshake for EDU Partners - US",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Handshake for EDU Partners - EU",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Handshake for Employers - US",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Handshake for Employers - EU",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Importer - US",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Importer - EU",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Insights Reporting - US",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Insights Reporting - EU",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          },
+          {
+            "name": "Handshake AI",
+            "status": {
+              "label": "Operational",
+              "class": "good"
+            }
+          }
+        ],
+        "incidents": [],
+        "note": "",
+        "error": "",
+        "fetch_state": "fresh",
+        "checked_at": "2026-12-28T22:11:21+00:00",
+        "last_successful_check": "2026-12-28T22:11:21+00:00"
+      }
+    },
+    {
+      "id": "campusgroups",
+      "name": "CampusGroups",
+      "url": "https://campusgroups.statuspage.io",
+      "result": {
+        "overall": {
+          "label": "Operational",
+          "class": "good"
+        },
+        "components": [],
+        "incidents": [],
+        "note": "The feed returned no component or incident details.",
+        "error": "",
+        "fetch_state": "fresh",
+        "checked_at": "2026-12-28T22:11:22+00:00",
+        "last_successful_check": "2026-12-28T22:11:22+00:00"
+      }
+    },
+    {
+      "id": "servicenow",
+      "name": "ServiceNow",
+      "url": "https://status.service-now.com",
+      "result": {
+        "overall": {
+          "label": "Status unavailable",
+          "class": "unknown"
+        },
+        "components": [],
+        "incidents": [],
+        "note": "",
+        "error": "HTTP Error 404: Not Found",
+        "fetch_state": "unavailable",
+        "checked_at": "2026-12-28T22:11:22+00:00",
+        "last_successful_check": ""
+      }
+    }
+  ],
   "summary": {
     "provider_count": 7,
-    "fetch_failures": 7
+    "fetch_failures": 2
   },
   "disclaimer": "Public provider status information only. This does not represent Brooklyn College tenant-specific or account-specific service health."
 }
