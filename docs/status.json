@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:02:18+00:00",
+  "generated_at": "2026-12-29T14:00:29+00:00",
   "refresh_interval_minutes": 5,
   "services": [
     {
@@ -22,8 +22,8 @@
         "note": "This public feed is not a complete tenant-level Microsoft 365 health dashboard. An empty feed does not confirm that every service is operational.",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2026-12-29T13:02:17+00:00",
-        "last_successful_check": "2026-12-29T13:02:17+00:00"
+        "checked_at": "2026-12-29T14:00:27+00:00",
+        "last_successful_check": "2026-12-29T14:00:27+00:00"
       }
     },
     {
@@ -40,7 +40,7 @@
         "note": "",
         "error": "HTTP Error 404: Not Found",
         "fetch_state": "unavailable",
-        "checked_at": "2026-12-29T13:02:17+00:00",
+        "checked_at": "2026-12-29T14:00:28+00:00",
         "last_successful_check": ""
       }
     },
@@ -136,8 +136,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2026-12-29T13:02:17+00:00",
-        "last_successful_check": "2026-12-29T13:02:17+00:00"
+        "checked_at": "2026-12-29T14:00:28+00:00",
+        "last_successful_check": "2026-12-29T14:00:28+00:00"
       }
     },
     {
@@ -2318,8 +2318,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2026-12-29T13:02:18+00:00",
-        "last_successful_check": "2026-12-29T13:02:18+00:00"
+        "checked_at": "2026-12-29T14:00:28+00:00",
+        "last_successful_check": "2026-12-29T14:00:28+00:00"
       }
     },
     {
@@ -2414,8 +2414,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2026-12-29T13:02:18+00:00",
-        "last_successful_check": "2026-12-29T13:02:18+00:00"
+        "checked_at": "2026-12-29T14:00:28+00:00",
+        "last_successful_check": "2026-12-29T14:00:28+00:00"
       }
     },
     {
@@ -2432,8 +2432,8 @@
         "note": "The feed returned no component or incident details.",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2026-12-29T13:02:18+00:00",
-        "last_successful_check": "2026-12-29T13:02:18+00:00"
+        "checked_at": "2026-12-29T14:00:28+00:00",
+        "last_successful_check": "2026-12-29T14:00:28+00:00"
       }
     },
     {
@@ -2450,7 +2450,7 @@
         "note": "",
         "error": "HTTP Error 404: Not Found",
         "fetch_state": "unavailable",
-        "checked_at": "2026-12-29T13:02:18+00:00",
+        "checked_at": "2026-12-29T14:00:29+00:00",
         "last_successful_check": ""
       }
     }
