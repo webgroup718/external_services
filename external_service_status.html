@@ -117,7 +117,7 @@ function renderService(service) {
       if (u.protocol === 'https:' || u.protocol === 'http:') {
         const p = el('p','meta'), a = document.createElement('a');
         a.href = u.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
-        a.textContent = 'View provider status page';
+        a.textContent = u.href;
         p.appendChild(a); card.appendChild(p);
       }
     } catch (_) {}
