@@ -4,47 +4,6 @@
   "refresh_interval_minutes": 5,
   "services": [
     {
-      "id": "microsoft365",
-      "name": "Microsoft 365",
-      "url": "https://status.cloud.microsoft/m365/",
-      "result": {
-        "overall": {
-          "label": "Updates reported — review details",
-          "class": "warn"
-        },
-        "components": [],
-        "incidents": [
-          {
-            "name": "Microsoft Admin Center",
-            "description": "div This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference&nbsp; a target=\"_blank\" href=\"https://www.twitter.com/MSFT365Status\" https://www.twitter.com/MSFT365Status /a &nbsp;for additional insights into widespread, active incidents. /div"
-          }
-        ],
-        "note": "This public feed is not a complete tenant-level Microsoft 365 health dashboard. An empty feed does not confirm that every service is operational.",
-        "error": "",
-        "fetch_state": "fresh",
-        "checked_at": "2026-12-30T17:03:44+00:00",
-        "last_successful_check": "2026-12-30T17:03:44+00:00"
-      }
-    },
-    {
-      "id": "brightspace",
-      "name": "CUNY Brightspace (D2L)",
-      "url": "https://status.d2l.com",
-      "result": {
-        "overall": {
-          "label": "Status unavailable",
-          "class": "unknown"
-        },
-        "components": [],
-        "incidents": [],
-        "note": "",
-        "error": "HTTP Error 404: Not Found",
-        "fetch_state": "unavailable",
-        "checked_at": "2026-12-30T17:03:44+00:00",
-        "last_successful_check": ""
-      }
-    },
-    {
       "id": "dropbox",
       "name": "Dropbox",
       "url": "https://status.dropbox.com",
@@ -2456,8 +2415,8 @@
     }
   ],
   "summary": {
-    "provider_count": 7,
-    "fetch_failures": 2
+    "provider_count": 5,
+    "fetch_failures": 1
   },
   "disclaimer": "Public provider status information only. This does not represent Brooklyn College tenant-specific or account-specific service health."
 }

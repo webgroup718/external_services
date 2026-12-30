@@ -20,20 +20,6 @@ TIMEOUT_SECONDS = 15
 
 SERVICES = [
     {
-        "id": "microsoft365",
-        "name": "Microsoft 365",
-        "url": "https://status.cloud.microsoft/m365/",
-        "feed": "https://status.cloud.microsoft/api/feed/mac",
-        "kind": "rss",
-    },
-    {
-        "id": "brightspace",
-        "name": "CUNY Brightspace (D2L)",
-        "url": "https://status.d2l.com",
-        "feed": "https://status.d2l.com/api/v2/summary.json",
-        "kind": "statuspage",
-    },
-    {
         "id": "dropbox",
         "name": "Dropbox",
         "url": "https://status.dropbox.com",

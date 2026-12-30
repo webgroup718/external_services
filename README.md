@@ -1,11 +1,9 @@
 # Brooklyn College External Service Status Monitor
 
-This project checks the seven public provider feeds outside the Brooklyn College network, stores the latest results in `docs/status.json`, and publishes that JSON through GitHub Pages.
+This project checks five public provider feeds outside the Brooklyn College network, stores the latest results in `docs/status.json`, and publishes that JSON through GitHub Pages.
 
 ## Included providers
 
-- Microsoft 365 public RSS feed
-- CUNY Brightspace (D2L) Statuspage API
 - Dropbox Statuspage API
 - Zoom Statuspage API
 - Handshake Statuspage API
@@ -77,7 +75,6 @@ If browser loading fails, check the browser developer console. A CORS or content
 - Scheduled workflows run from the repository's default branch.
 - GitHub may disable scheduled workflows in public repositories after 60 days without repository activity. Review the Actions tab periodically.
 - The data is public. Do not add credentials, tokens, internal URLs, or tenant-specific health data.
-- The Microsoft feed is a public update feed, not a tenant health API. An empty feed does not mean all Microsoft 365 services are operational.
 - The provider status feeds are controlled by the providers and can change without notice.
 
 ## Files
