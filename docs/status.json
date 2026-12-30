@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-30T18:45:09+00:00",
-  "refresh_interval_minutes": 5,
+  "refresh_interval_minutes": 30,
   "services": [
     {
       "id": "dropbox",

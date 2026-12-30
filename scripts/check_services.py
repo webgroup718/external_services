@@ -211,7 +211,7 @@ def main() -> int:
     document = {
         "schema_version": 1,
         "generated_at": now_iso(),
-        "refresh_interval_minutes": 5,
+        "refresh_interval_minutes": 30,
         "services": results,
         "summary": {
             "provider_count": len(results),
