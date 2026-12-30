@@ -30,7 +30,7 @@ button{border:1px solid #cbd5e1;border-radius:7px;padding:8px 13px;background:#f
 <script>
 (() => {
 "use strict";
-const DATA_URL = './status.json';
+const DATA_URLS = ['./docs/status.json','./status.json'];
 const servicesEl = document.getElementById('services');
 const noticeEl = document.getElementById('notice');
 const updatedEl = document.getElementById('updated');
@@ -142,8 +142,11 @@ async function loadStatus() {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 15000);
   try {
-    // Hosted alongside status.json on GitHub Pages, so this request is same-origin.
-    const response = await fetch(DATA_URL,{method:'GET',cache:'no-store',credentials:'same-origin',signal:controller.signal});
+    let response;
+    for (const url of DATA_URLS) {
+      response = await fetch(url,{method:'GET',cache:'no-store',credentials:'same-origin',signal:controller.signal});
+      if (response.ok) break;
+    }
     if (!response.ok) throw new Error('Status data source returned HTTP '+response.status+'.');
     const data = await response.json();
     if (!data || !Array.isArray(data.services) || !data.services.length)
