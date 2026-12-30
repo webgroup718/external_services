@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T08:36:09+00:00",
+  "generated_at": "2026-12-30T09:28:52+00:00",
   "refresh_interval_minutes": 5,
   "services": [
     {
@@ -22,8 +22,8 @@
         "note": "This public feed is not a complete tenant-level Microsoft 365 health dashboard. An empty feed does not confirm that every service is operational.",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2026-12-30T08:36:08+00:00",
-        "last_successful_check": "2026-12-30T08:36:08+00:00"
+        "checked_at": "2026-12-30T09:28:27+00:00",
+        "last_successful_check": "2026-12-30T09:28:27+00:00"
       }
     },
     {
@@ -40,7 +40,7 @@
         "note": "",
         "error": "HTTP Error 404: Not Found",
         "fetch_state": "unavailable",
-        "checked_at": "2026-12-30T08:36:08+00:00",
+        "checked_at": "2026-12-30T09:28:28+00:00",
         "last_successful_check": ""
       }
     },
@@ -136,8 +136,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2026-12-30T08:36:08+00:00",
-        "last_successful_check": "2026-12-30T08:36:08+00:00"
+        "checked_at": "2026-12-30T09:28:28+00:00",
+        "last_successful_check": "2026-12-30T09:28:28+00:00"
       }
     },
     {
@@ -2318,8 +2318,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2026-12-30T08:36:08+00:00",
-        "last_successful_check": "2026-12-30T08:36:08+00:00"
+        "checked_at": "2026-12-30T09:28:28+00:00",
+        "last_successful_check": "2026-12-30T09:28:28+00:00"
       }
     },
     {
@@ -2414,8 +2414,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2026-12-30T08:36:08+00:00",
-        "last_successful_check": "2026-12-30T08:36:08+00:00"
+        "checked_at": "2026-12-30T09:28:32+00:00",
+        "last_successful_check": "2026-12-30T09:28:32+00:00"
       }
     },
     {
@@ -2424,16 +2424,16 @@
       "url": "https://campusgroups.statuspage.io",
       "result": {
         "overall": {
-          "label": "Operational",
-          "class": "good"
+          "label": "Status unavailable",
+          "class": "unknown"
         },
         "components": [],
         "incidents": [],
-        "note": "The feed returned no component or incident details.",
-        "error": "",
-        "fetch_state": "fresh",
-        "checked_at": "2026-12-30T08:36:08+00:00",
-        "last_successful_check": "2026-12-30T08:36:08+00:00"
+        "note": "",
+        "error": "The read operation timed out",
+        "fetch_state": "unavailable",
+        "checked_at": "2026-12-30T09:28:37+00:00",
+        "last_successful_check": ""
       }
     },
     {
@@ -2450,14 +2450,14 @@
         "note": "",
         "error": "HTTP Error 404: Not Found",
         "fetch_state": "unavailable",
-        "checked_at": "2026-12-30T08:36:09+00:00",
+        "checked_at": "2026-12-30T09:28:52+00:00",
         "last_successful_check": ""
       }
     }
   ],
   "summary": {
     "provider_count": 7,
-    "fetch_failures": 2
+    "fetch_failures": 3
   },
   "disclaimer": "Public provider status information only. This does not represent Brooklyn College tenant-specific or account-specific service health."
 }
