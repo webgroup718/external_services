@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>External Service Status</title>
+<style>
+:root{--ink:#202938;--muted:#64748b;--line:#e2e8f0;--page:#f4f7fb;--green:#16834a;--greenbg:#e8f6ed;--amber:#946200;--amberbg:#fff4d6;--red:#b42318;--redbg:#feeceb;--gray:#596579;--graybg:#edf1f5;--blue:#145da0}
+*{box-sizing:border-box}body{margin:0;padding:28px 18px 48px;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1120px;margin:auto}header{margin-bottom:22px}h1{margin:0 0 6px;font-size:clamp(25px,4vw,34px)}.intro{margin:0;color:var(--muted)}
+.toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:18px 0;color:var(--muted);font-size:13px}
+button{border:1px solid #cbd5e1;border-radius:7px;padding:8px 13px;background:#fff;color:var(--ink);font:inherit;cursor:pointer}button:disabled{opacity:.6;cursor:wait}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:15px}.card,.message{background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px}.card{box-shadow:0 2px 7px rgba(15,23,42,.035);min-width:0}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}h2{margin:0;font-size:17px}.status{display:inline-flex;align-items:center;gap:6px;border-radius:20px;padding:4px 9px;font-size:12px;font-weight:650;white-space:nowrap}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.operational{color:var(--green);background:var(--greenbg)}.maintenance,.degraded{color:var(--amber);background:var(--amberbg)}.outage{color:var(--red);background:var(--redbg)}.unknown,.stale{color:var(--gray);background:var(--graybg)}
+.meta{margin:10px 0 0;color:var(--muted);font-size:12px;overflow-wrap:anywhere}.card a{color:var(--blue);text-decoration:none}.card a:hover{text-decoration:underline}
+.section{margin-top:14px;padding-top:12px;border-top:1px solid #edf0f4}.section h3{margin:0 0 6px;font-size:13px}.section ul{margin:0;padding-left:18px;color:#475569;font-size:13px}.section li+li{margin-top:5px}
+.section details{margin-top:8px;color:#475569;font-size:13px}.section summary{cursor:pointer;color:var(--blue)}.status{white-space:normal;text-align:center;max-width:60%}.message{color:var(--muted)}.error{color:var(--red)}footer{margin-top:22px;color:var(--muted);font-size:12px}
+@media(max-width:520px){body{padding:22px 12px 36px}.card{padding:15px}.card-head{flex-direction:column}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><h1>External Service Status</h1><p class="intro">Current availability information for selected third-party services.</p></header>
+<div class="toolbar"><span id="updated">Loading latest status information…</span><button id="refresh" type="button">Refresh status</button></div>
+<div id="notice" class="message" role="status">Connecting to the status data source…</div>
+<section id="services" class="grid" aria-live="polite"></section>
+<footer>Status information is retrieved from providers’ public status pages and may be subject to reporting delays.</footer>
+</main>
+<script>
+(() => {
+"use strict";
+const DATA_URL = './status.json';
+const servicesEl = document.getElementById('services');
+const noticeEl = document.getElementById('notice');
+const updatedEl = document.getElementById('updated');
+const refreshButton = document.getElementById('refresh');
+let inFlight = false;
+let nextRefresh;
+function str(v, fallback='') {
+  return typeof v === 'string' || typeof v === 'number' ? String(v) : fallback;
+}
+function el(tag, cls='', text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined && text !== null) n.textContent = String(text);
+  return n;
+}
+function fmtDate(value) {
+  if (!value) return '';
+  const time = new Date(value);
+  return Number.isNaN(time.getTime()) ? String(value) : time.toLocaleString();
+}
+function statusInfo(result) {
+  const overall = result.overall || {};
+  const label = str(overall.label, 'Status unavailable');
+  const key = str(overall.class).toLowerCase();
+  const lower = label.toLowerCase();
+  let cls = 'unknown';
+  if (['bad','down','outage','critical','danger','error'].includes(key)) cls = 'outage';
+  else if (['warn','warning','degraded','maintenance'].includes(key))
+    cls = lower.includes('maintenance') ? 'maintenance' : 'degraded';
+  else if (['good','ok','operational','success'].includes(key)) cls = 'operational';
+  else if (lower.includes('major outage') || lower.includes('critical outage')) cls = 'outage';
+  else if (lower.includes('degraded') || lower.includes('partial outage')) cls = 'degraded';
+  else if (lower === 'operational') cls = 'operational';
+  const state = str(result.fetch_state).toLowerCase();
+  if (state === 'unavailable') return {label:'Status feed unavailable', cls:'unknown'};
+  if (state === 'stale') return {label:'Last known: ' + label, cls:'stale'};
+  return {label, cls};
+}
+function addSection(card, title, items) {
+  if (!Array.isArray(items) || !items.length) return;
+  const entries = [];
+  const seen = new Set();
+  for (const item of items) {
+    let label = '';
+    if (typeof item === 'string') label = item;
+    else if (item && typeof item === 'object') {
+      label = str(item.name || item.title || item.component || item.incident);
+      const status = typeof item.status === 'object' && item.status
+        ? str(item.status.label) : str(item.status);
+      if (status) label += (label ? ' — ' : '') + status;
+      const detail = str(item.description || item.body || item.impact);
+      if (detail) label += (label ? ': ' : '') + detail;
+    }
+    if (label && !seen.has(label)) { seen.add(label); entries.push(label); }
+  }
+  if (!entries.length) return;
+  const section = el('div','section');
+  section.appendChild(el('h3','',title));
+  const ul = document.createElement('ul');
+  entries.slice(0,10).forEach(label => ul.appendChild(el('li','',label)));
+  section.appendChild(ul);
+  if (entries.length > 10) {
+    const details = el('details');
+    details.appendChild(el('summary','','Show ' + (entries.length-10) + ' more'));
+    const rest = el('ul');
+    entries.slice(10).forEach(label => rest.appendChild(el('li','',label)));
+    details.appendChild(rest);
+    section.appendChild(details);
+  }
+  card.appendChild(section);
+}
+function renderService(service) {
+  // The published status.json stores provider results under service.result.
+  const result = service.result && typeof service.result === 'object' ? service.result : {};
+  const card = el('article','card'), head = el('div','card-head');
+  head.appendChild(el('h2','',str(service.name || service.id,'Unnamed service')));
+  const info = statusInfo(result);
+  head.appendChild(el('span','status '+info.cls,info.label));
+  card.appendChild(head);
+  const link = str(service.url);
+  if (link) {
+    try {
+      const u = new URL(link);
+      if (u.protocol === 'https:' || u.protocol === 'http:') {
+        const p = el('p','meta'), a = document.createElement('a');
+        a.href = u.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        a.textContent = 'View provider status page';
+        p.appendChild(a); card.appendChild(p);
+      }
+    } catch (_) {}
+  }
+  if (result.checked_at) card.appendChild(el('p','meta','Last checked: '+fmtDate(result.checked_at)));
+  if (result.fetch_state === 'stale' && result.last_successful_check)
+    card.appendChild(el('p','meta','Last successful check: '+fmtDate(result.last_successful_check)));
+  if (result.note) card.appendChild(el('p','meta',str(result.note)));
+  if (result.error) card.appendChild(el('p','meta','Feed error: '+str(result.error)));
+  addSection(card,'Components',result.components);
+  addSection(card,'Reported incidents',result.incidents);
+  return card;
+}
+async function loadStatus() {
+  if (inFlight) return;
+  inFlight = true; refreshButton.disabled = true;
+  clearTimeout(nextRefresh);
+  const existing = servicesEl.children.length > 0;
+  noticeEl.hidden = false; noticeEl.className = 'message';
+  noticeEl.textContent = 'Loading status information…';
+  let interval = 5;
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  try {
+    // Hosted alongside status.json on GitHub Pages, so this request is same-origin.
+    const response = await fetch(DATA_URL,{method:'GET',cache:'no-store',credentials:'same-origin',signal:controller.signal});
+    if (!response.ok) throw new Error('Status data source returned HTTP '+response.status+'.');
+    const data = await response.json();
+    if (!data || !Array.isArray(data.services) || !data.services.length)
+      throw new Error('The feed did not contain a services list.');
+    const cards = data.services.filter(s=>s && typeof s==='object').map(renderService);
+    if (!cards.length) throw new Error('The feed contained no valid service records.');
+    servicesEl.replaceChildren(...cards);
+    const generated = fmtDate(data.generated_at);
+    const requestedInterval = Number(data.refresh_interval_minutes);
+    if (Number.isFinite(requestedInterval) && requestedInterval >= 1)
+      interval = Math.min(requestedInterval,60);
+    const age = generated ? Date.now() - new Date(data.generated_at).getTime() : NaN;
+    updatedEl.textContent = generated ? 'Status data last updated: '+generated : 'Status data loaded successfully.';
+    if (Number.isFinite(age) && age > interval * 3 * 60000) {
+      noticeEl.className='message';
+      noticeEl.textContent='The published feed is older than expected. The following records may not reflect current availability.';
+    } else noticeEl.hidden=true;
+  } catch (err) {
+    noticeEl.className='message error';
+    noticeEl.textContent=(existing ? 'Unable to refresh. Displaying the previously loaded status results. ' : 'Unable to load status information. ')
+      +(err && err.name === 'AbortError' ? 'The request timed out.' : str(err && err.message,'Please try again later.'));
+    if (!existing) updatedEl.textContent='Status data could not be loaded.';
+  } finally {
+    clearTimeout(timeout); inFlight=false; refreshButton.disabled=false;
+    nextRefresh=setTimeout(loadStatus, interval*60000);
+  }
+}
+refreshButton.addEventListener('click',loadStatus);
+loadStatus();
+})();
+</script>
+</body>
+</html>
