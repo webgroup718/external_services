@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T06:59:22+00:00",
+  "generated_at": "2027-01-01T08:11:22+00:00",
   "refresh_interval_minutes": 30,
   "services": [
     {
@@ -95,8 +95,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2027-01-01T06:59:21+00:00",
-        "last_successful_check": "2027-01-01T06:59:21+00:00"
+        "checked_at": "2027-01-01T08:11:21+00:00",
+        "last_successful_check": "2027-01-01T08:11:21+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
       "url": "https://www.zoomstatus.com",
       "result": {
         "overall": {
-          "label": "Degraded performance",
-          "class": "warn"
+          "label": "Operational",
+          "class": "good"
         },
         "components": [
           {
@@ -378,8 +378,8 @@
           {
             "name": "Calling (Inbound/Outbound)",
             "status": {
-              "label": "Degraded performance",
-              "class": "warn"
+              "label": "Operational",
+              "class": "good"
             }
           },
           {
@@ -469,8 +469,8 @@
           {
             "name": "Voice (Inbound/Outbound)",
             "status": {
-              "label": "Degraded performance",
-              "class": "warn"
+              "label": "Operational",
+              "class": "good"
             }
           },
           {
@@ -2273,17 +2273,12 @@
             }
           }
         ],
-        "incidents": [
-          {
-            "name": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
-            "description": "identified · Impact: minor"
-          }
-        ],
+        "incidents": [],
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2027-01-01T06:59:21+00:00",
-        "last_successful_check": "2027-01-01T06:59:21+00:00"
+        "checked_at": "2027-01-01T08:11:21+00:00",
+        "last_successful_check": "2027-01-01T08:11:21+00:00"
       }
     },
     {
@@ -2378,8 +2373,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2027-01-01T06:59:21+00:00",
-        "last_successful_check": "2027-01-01T06:59:21+00:00"
+        "checked_at": "2027-01-01T08:11:21+00:00",
+        "last_successful_check": "2027-01-01T08:11:21+00:00"
       }
     },
     {
@@ -2396,8 +2391,8 @@
         "note": "The feed returned no component or incident details.",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2027-01-01T06:59:22+00:00",
-        "last_successful_check": "2027-01-01T06:59:22+00:00"
+        "checked_at": "2027-01-01T08:11:21+00:00",
+        "last_successful_check": "2027-01-01T08:11:21+00:00"
       }
     },
     {
@@ -2414,7 +2409,7 @@
         "note": "",
         "error": "HTTP Error 404: Not Found",
         "fetch_state": "unavailable",
-        "checked_at": "2027-01-01T06:59:22+00:00",
+        "checked_at": "2027-01-01T08:11:21+00:00",
         "last_successful_check": ""
       }
     }
