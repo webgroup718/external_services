@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T10:18:52+00:00",
+  "generated_at": "2027-01-01T11:15:02+00:00",
   "refresh_interval_minutes": 30,
   "services": [
     {
@@ -95,8 +95,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2027-01-01T10:18:51+00:00",
-        "last_successful_check": "2027-01-01T10:18:51+00:00"
+        "checked_at": "2027-01-01T11:14:33+00:00",
+        "last_successful_check": "2027-01-01T11:14:33+00:00"
       }
     },
     {
@@ -2277,8 +2277,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2027-01-01T10:18:51+00:00",
-        "last_successful_check": "2027-01-01T10:18:51+00:00"
+        "checked_at": "2027-01-01T11:14:41+00:00",
+        "last_successful_check": "2027-01-01T11:14:41+00:00"
       }
     },
     {
@@ -2373,8 +2373,8 @@
         "note": "",
         "error": "",
         "fetch_state": "fresh",
-        "checked_at": "2027-01-01T10:18:51+00:00",
-        "last_successful_check": "2027-01-01T10:18:51+00:00"
+        "checked_at": "2027-01-01T11:14:42+00:00",
+        "last_successful_check": "2027-01-01T11:14:42+00:00"
       }
     },
     {
@@ -2383,16 +2383,16 @@
       "url": "https://campusgroups.statuspage.io",
       "result": {
         "overall": {
-          "label": "Operational",
-          "class": "good"
+          "label": "Status unavailable",
+          "class": "unknown"
         },
         "components": [],
         "incidents": [],
-        "note": "The feed returned no component or incident details.",
-        "error": "",
-        "fetch_state": "fresh",
-        "checked_at": "2027-01-01T10:18:52+00:00",
-        "last_successful_check": "2027-01-01T10:18:52+00:00"
+        "note": "",
+        "error": "The read operation timed out",
+        "fetch_state": "unavailable",
+        "checked_at": "2027-01-01T11:14:47+00:00",
+        "last_successful_check": ""
       }
     },
     {
@@ -2409,14 +2409,14 @@
         "note": "",
         "error": "HTTP Error 404: Not Found",
         "fetch_state": "unavailable",
-        "checked_at": "2027-01-01T10:18:52+00:00",
+        "checked_at": "2027-01-01T11:15:02+00:00",
         "last_successful_check": ""
       }
     }
   ],
   "summary": {
     "provider_count": 5,
-    "fetch_failures": 1
+    "fetch_failures": 2
   },
   "disclaimer": "Public provider status information only. This does not represent Brooklyn College tenant-specific or account-specific service health."
 }
